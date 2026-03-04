@@ -1,0 +1,1760 @@
+{
+  "events": [
+    {
+      "ts": 1772760529712852000,
+      "label": "+ /home/user/.work/qemu/build/qemu-system-x86_64 -plugin /home/user/.work/qemu/build/..//build/contrib/plugins/libuftrace.so,trace-privilege-level=on -nodefaults -display none -serial mon:stdio -netdev user,id=vnet -device virtio-net-pci,netdev=vnet -cpu max -smp 1 -m 8G -bios ./out/OVMF.fd -kernel ./out/bzImage -drive format=raw,file=./out/host.ext4,if=virtio -append 'nokaslr console=ttyS0 root=/dev/vda rw init=/init -- true' -virtfs local,path=/home/user/.work/qemu-linux-stack/,mount_tag=host,security_model=mapped,readonly=off"
+    },
+    {
+      "ts": 1772760555131407000,
+      "label": "[    0.000000] Linux version 6.17.0-00001-g93520a8bc4a9 (root@pc) (x86_64-linux-gnu-gcc (Debian 14.2.0-19) 14.2.0, GNU ld (GNU Binutils for Debian) 2.44) #2 SMP PREEMPT_DYNAMIC Thu Mar  5 19:59:54 UTC 2026"
+    },
+    {
+      "ts": 1772760555132162000,
+      "label": "[    0.000000] Command line: nokaslr console=ttyS0 root=/dev/vda rw init=/init -- true"
+    },
+    {
+      "ts": 1772760555132430000,
+      "label": "[    0.000000] BIOS-provided physical RAM map:"
+    },
+    {
+      "ts": 1772760555133354000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000000000000-0x000000000009ffff] usable"
+    },
+    {
+      "ts": 1772760555133775000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000000100000-0x00000000007fffff] usable"
+    },
+    {
+      "ts": 1772760555134196000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000000800000-0x0000000000807fff] ACPI NVS"
+    },
+    {
+      "ts": 1772760555134602000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000000808000-0x000000000080afff] usable"
+    },
+    {
+      "ts": 1772760555135022000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x000000000080b000-0x000000000080bfff] ACPI NVS"
+    },
+    {
+      "ts": 1772760555135425000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x000000000080c000-0x0000000000810fff] usable"
+    },
+    {
+      "ts": 1772760555135847000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000000811000-0x00000000008fffff] ACPI NVS"
+    },
+    {
+      "ts": 1772760555136254000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000000900000-0x00000000bf8ecfff] usable"
+    },
+    {
+      "ts": 1772760555136674000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bf8ed000-0x00000000bfb6cfff] reserved"
+    },
+    {
+      "ts": 1772760555137095000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfb6d000-0x00000000bfb7efff] ACPI data"
+    },
+    {
+      "ts": 1772760555137517000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfb7f000-0x00000000bfbfefff] ACPI NVS"
+    },
+    {
+      "ts": 1772760555137924000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfbff000-0x00000000bfeaefff] usable"
+    },
+    {
+      "ts": 1772760555138344000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfeaf000-0x00000000bfeb2fff] reserved"
+    },
+    {
+      "ts": 1772760555138763000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfeb3000-0x00000000bfeb4fff] ACPI NVS"
+    },
+    {
+      "ts": 1772760555139172000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfeb5000-0x00000000bfef3fff] usable"
+    },
+    {
+      "ts": 1772760555139583000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bfef4000-0x00000000bff77fff] reserved"
+    },
+    {
+      "ts": 1772760555139992000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x00000000bff78000-0x00000000bfffffff] ACPI NVS"
+    },
+    {
+      "ts": 1772760555140395000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x0000000100000000-0x000000023fffffff] usable"
+    },
+    {
+      "ts": 1772760555140804000,
+      "label": "[    0.000000] BIOS-e820: [mem 0x000000fd00000000-0x000000ffffffffff] reserved"
+    },
+    {
+      "ts": 1772760555141105000,
+      "label": "[    0.000000] NX (Execute Disable) protection: active"
+    },
+    {
+      "ts": 1772760555141370000,
+      "label": "[    0.000000] APIC: Static calls initialized"
+    },
+    {
+      "ts": 1772760555141599000,
+      "label": "[    0.000000] efi: EFI v2.7 by EDK II"
+    },
+    {
+      "ts": 1772760555142146000,
+      "label": "[    0.000000] efi: SMBIOS=0xbf93f000 ACPI=0xbfb7e000 ACPI 2.0=0xbfb7e014 MEMATTR=0xbe011698 RNG=0xbfb75018"
+    },
+    {
+      "ts": 1772760555142371000,
+      "label": "[    0.000000] random: crng init done"
+    },
+    {
+      "ts": 1772760555142582000,
+      "label": "[    0.000000] SMBIOS 2.8 present."
+    },
+    {
+      "ts": 1772760555143016000,
+      "label": "[    0.000000] DMI: QEMU Standard PC (i440FX + PIIX, 1996), BIOS unknown 02/02/2022"
+    },
+    {
+      "ts": 1772760555143286000,
+      "label": "[    0.000000] DMI: Memory slots populated: 1/1"
+    },
+    {
+      "ts": 1772760555143570000,
+      "label": "[    0.000000] tsc: Fast TSC calibration using PIT"
+    },
+    {
+      "ts": 1772760555143859000,
+      "label": "[    0.000000] tsc: Detected 3072.020 MHz processor"
+    },
+    {
+      "ts": 1772760555144323000,
+      "label": "[    0.004593] last_pfn = 0x240000 max_arch_pfn = 0x10000000000"
+    },
+    {
+      "ts": 1772760555144809000,
+      "label": "[    0.005748] MTRR map: 4 entries (2 fixed + 2 variable; max 18), built from 8 variable MTRRs"
+    },
+    {
+      "ts": 1772760555145215000,
+      "label": "[    0.006142] x86/PAT: Configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- WT"
+    },
+    {
+      "ts": 1772760555145562000,
+      "label": "[    0.007631] last_pfn = 0xbfef4 max_arch_pfn = 0x10000000000"
+    },
+    {
+      "ts": 1772760555145840000,
+      "label": "[    0.236621] Using GB pages for direct mapping"
+    },
+    {
+      "ts": 1772760555146058000,
+      "label": "[    0.365795] Secure boot disabled"
+    },
+    {
+      "ts": 1772760555146401000,
+      "label": "[    0.366422] ACPI: Early table checksum verification disabled"
+    },
+    {
+      "ts": 1772760555146755000,
+      "label": "[    0.367232] ACPI: RSDP 0x00000000BFB7E014 000024 (v02 BOCHS )"
+    },
+    {
+      "ts": 1772760555147250000,
+      "label": "[    0.367959] ACPI: XSDT 0x00000000BFB7D0E8 000044 (v01 BOCHS  BXPC     00000001      01000013)"
+    },
+    {
+      "ts": 1772760555147750000,
+      "label": "[    0.369471] ACPI: FACP 0x00000000BFB79000 000074 (v01 BOCHS  BXPC     00000001 BXPC 00000001)"
+    },
+    {
+      "ts": 1772760555148249000,
+      "label": "[    0.370873] ACPI: DSDT 0x00000000BFB7A000 00217F (v01 BOCHS  BXPC     00000001 BXPC 00000001)"
+    },
+    {
+      "ts": 1772760555148544000,
+      "label": "[    0.371263] ACPI: FACS 0x00000000BFBDD000 000040"
+    },
+    {
+      "ts": 1772760555149040000,
+      "label": "[    0.371574] ACPI: APIC 0x00000000BFB78000 000078 (v03 BOCHS  BXPC     00000001 BXPC 00000001)"
+    },
+    {
+      "ts": 1772760555149544000,
+      "label": "[    0.371876] ACPI: HPET 0x00000000BFB77000 000038 (v01 BOCHS  BXPC     00000001 BXPC 00000001)"
+    },
+    {
+      "ts": 1772760555150043000,
+      "label": "[    0.372173] ACPI: WAET 0x00000000BFB76000 000028 (v01 BOCHS  BXPC     00000001 BXPC 00000001)"
+    },
+    {
+      "ts": 1772760555150468000,
+      "label": "[    0.372576] ACPI: Reserving FACP table memory at [mem 0xbfb79000-0xbfb79073]"
+    },
+    {
+      "ts": 1772760555150889000,
+      "label": "[    0.372735] ACPI: Reserving DSDT table memory at [mem 0xbfb7a000-0xbfb7c17e]"
+    },
+    {
+      "ts": 1772760555151310000,
+      "label": "[    0.372846] ACPI: Reserving FACS table memory at [mem 0xbfbdd000-0xbfbdd03f]"
+    },
+    {
+      "ts": 1772760555151731000,
+      "label": "[    0.372955] ACPI: Reserving APIC table memory at [mem 0xbfb78000-0xbfb78077]"
+    },
+    {
+      "ts": 1772760555152152000,
+      "label": "[    0.373063] ACPI: Reserving HPET table memory at [mem 0xbfb77000-0xbfb77037]"
+    },
+    {
+      "ts": 1772760555152570000,
+      "label": "[    0.373171] ACPI: Reserving WAET table memory at [mem 0xbfb76000-0xbfb76027]"
+    },
+    {
+      "ts": 1772760555152822000,
+      "label": "[    0.377581] No NUMA configuration found"
+    },
+    {
+      "ts": 1772760555153225000,
+      "label": "[    0.377671] Faking a node at [mem 0x0000000000000000-0x000000023fffffff]"
+    },
+    {
+      "ts": 1772760555153594000,
+      "label": "[    0.379014] NODE_DATA(0) allocated [mem 0x23fffa900-0x23fffdfff]"
+    },
+    {
+      "ts": 1772760555153775000,
+      "label": "[    0.386420] Zone ranges:"
+    },
+    {
+      "ts": 1772760555154145000,
+      "label": "[    0.386519]   DMA      [mem 0x0000000000001000-0x0000000000ffffff]"
+    },
+    {
+      "ts": 1772760555154514000,
+      "label": "[    0.386771]   DMA32    [mem 0x0000000001000000-0x00000000ffffffff]"
+    },
+    {
+      "ts": 1772760555154886000,
+      "label": "[    0.386901]   Normal   [mem 0x0000000100000000-0x000000023fffffff]"
+    },
+    {
+      "ts": 1772760555155164000,
+      "label": "[    0.387039] Movable zone start for each node"
+    },
+    {
+      "ts": 1772760555155400000,
+      "label": "[    0.387155] Early memory node ranges"
+    },
+    {
+      "ts": 1772760555155782000,
+      "label": "[    0.387259]   node   0: [mem 0x0000000000001000-0x000000000009ffff]"
+    },
+    {
+      "ts": 1772760555156158000,
+      "label": "[    0.387620]   node   0: [mem 0x0000000000100000-0x00000000007fffff]"
+    },
+    {
+      "ts": 1772760555156535000,
+      "label": "[    0.387727]   node   0: [mem 0x0000000000808000-0x000000000080afff]"
+    },
+    {
+      "ts": 1772760555156915000,
+      "label": "[    0.387829]   node   0: [mem 0x000000000080c000-0x0000000000810fff]"
+    },
+    {
+      "ts": 1772760555157310000,
+      "label": "[    0.387930]   node   0: [mem 0x0000000000900000-0x00000000bf8ecfff]"
+    },
+    {
+      "ts": 1772760555157692000,
+      "label": "[    0.388108]   node   0: [mem 0x00000000bfbff000-0x00000000bfeaefff]"
+    },
+    {
+      "ts": 1772760555158066000,
+      "label": "[    0.388211]   node   0: [mem 0x00000000bfeb5000-0x00000000bfef3fff]"
+    },
+    {
+      "ts": 1772760555158443000,
+      "label": "[    0.388311]   node   0: [mem 0x0000000100000000-0x000000023fffffff]"
+    },
+    {
+      "ts": 1772760555158869000,
+      "label": "[    0.388665] Initmem setup node 0 [mem 0x0000000000001000-0x000000023fffffff]"
+    },
+    {
+      "ts": 1772760555159220000,
+      "label": "[    0.395077] On node 0, zone DMA: 1 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555159577000,
+      "label": "[    0.397074] On node 0, zone DMA: 96 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555159928000,
+      "label": "[    0.397190] On node 0, zone DMA: 8 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555160292000,
+      "label": "[    0.397290] On node 0, zone DMA: 1 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555160665000,
+      "label": "[    0.399113] On node 0, zone DMA: 239 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555161050000,
+      "label": "[    1.268892] On node 0, zone DMA32: 786 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555161429000,
+      "label": "[    1.269102] On node 0, zone DMA32: 6 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555161814000,
+      "label": "[    2.578348] On node 0, zone Normal: 268 pages in unavailable ranges"
+    },
+    {
+      "ts": 1772760555162080000,
+      "label": "[    2.579345] ACPI: PM-Timer IO Port: 0xb008"
+    },
+    {
+      "ts": 1772760555162435000,
+      "label": "[    2.580425] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])"
+    },
+    {
+      "ts": 1772760555162856000,
+      "label": "[    2.581376] IOAPIC[0]: apic_id 0, version 32, address 0xfec00000, GSI 0-23"
+    },
+    {
+      "ts": 1772760555163231000,
+      "label": "[    2.581780] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)"
+    },
+    {
+      "ts": 1772760555163623000,
+      "label": "[    2.582368] ACPI: INT_SRC_OVR (bus 0 bus_irq 5 global_irq 5 high level)"
+    },
+    {
+      "ts": 1772760555164016000,
+      "label": "[    2.582573] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)"
+    },
+    {
+      "ts": 1772760555164417000,
+      "label": "[    2.582856] ACPI: INT_SRC_OVR (bus 0 bus_irq 10 global_irq 10 high level)"
+    },
+    {
+      "ts": 1772760555164824000,
+      "label": "[    2.582999] ACPI: INT_SRC_OVR (bus 0 bus_irq 11 global_irq 11 high level)"
+    },
+    {
+      "ts": 1772760555165217000,
+      "label": "[    2.583702] ACPI: Using ACPI (MADT) for SMP configuration information"
+    },
+    {
+      "ts": 1772760555165545000,
+      "label": "[    2.583858] ACPI: HPET id: 0x8086a201 base: 0xfed00000"
+    },
+    {
+      "ts": 1772760555165842000,
+      "label": "[    2.585077] CPU topo: Max. logical packages:   1"
+    },
+    {
+      "ts": 1772760555166137000,
+      "label": "[    2.585174] CPU topo: Max. logical dies:       1"
+    },
+    {
+      "ts": 1772760555166427000,
+      "label": "[    2.585267] CPU topo: Max. dies per package:   1"
+    },
+    {
+      "ts": 1772760555166717000,
+      "label": "[    2.585865] CPU topo: Max. threads per core:   1"
+    },
+    {
+      "ts": 1772760555167022000,
+      "label": "[    2.586275] CPU topo: Num. cores per package:     1"
+    },
+    {
+      "ts": 1772760555167329000,
+      "label": "[    2.586381] CPU topo: Num. threads per package:   1"
+    },
+    {
+      "ts": 1772760555167693000,
+      "label": "[    2.586468] CPU topo: Allowing 1 present CPUs plus 0 hotplug CPUs"
+    },
+    {
+      "ts": 1772760555168137000,
+      "label": "[    2.589778] PM: hibernation: Registered nosave memory: [mem 0x00000000-0x00000fff]"
+    },
+    {
+      "ts": 1772760555168584000,
+      "label": "[    2.590018] PM: hibernation: Registered nosave memory: [mem 0x000a0000-0x000fffff]"
+    },
+    {
+      "ts": 1772760555169040000,
+      "label": "[    2.590224] PM: hibernation: Registered nosave memory: [mem 0x00800000-0x00807fff]"
+    },
+    {
+      "ts": 1772760555169497000,
+      "label": "[    2.590431] PM: hibernation: Registered nosave memory: [mem 0x0080b000-0x0080bfff]"
+    },
+    {
+      "ts": 1772760555169951000,
+      "label": "[    2.590651] PM: hibernation: Registered nosave memory: [mem 0x00811000-0x008fffff]"
+    },
+    {
+      "ts": 1772760555170406000,
+      "label": "[    2.590875] PM: hibernation: Registered nosave memory: [mem 0xbf8ed000-0xbfbfefff]"
+    },
+    {
+      "ts": 1772760555170858000,
+      "label": "[    2.591096] PM: hibernation: Registered nosave memory: [mem 0xbfeaf000-0xbfeb4fff]"
+    },
+    {
+      "ts": 1772760555171314000,
+      "label": "[    2.591326] PM: hibernation: Registered nosave memory: [mem 0xbfef4000-0xffffffff]"
+    },
+    {
+      "ts": 1772760555171693000,
+      "label": "[    2.591666] [mem 0xc0000000-0xffffffff] available for PCI devices"
+    },
+    {
+      "ts": 1772760555172037000,
+      "label": "[    2.592898] Booting paravirtualized kernel on bare hardware"
+    },
+    {
+      "ts": 1772760555172638000,
+      "label": "[    2.593467] clocksource: refined-jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns"
+    },
+    {
+      "ts": 1772760555173084000,
+      "label": "[    2.851306] setup_percpu: NR_CPUS:64 nr_cpumask_bits:1 nr_cpu_ids:1 nr_node_ids:1"
+    },
+    {
+      "ts": 1772760555173488000,
+      "label": "[    2.858827] percpu: Embedded 43 pages/cpu s136664 r8192 d31272 u2097152"
+    },
+    {
+      "ts": 1772760555173996000,
+      "label": "[    2.864860] Kernel command line: nokaslr console=ttyS0 root=/dev/vda rw init=/init -- true"
+    },
+    {
+      "ts": 1772760555174437000,
+      "label": "[    2.869009] printk: log buffer data + meta data: 262144 + 917504 = 1179648 bytes"
+    },
+    {
+      "ts": 1772760555174907000,
+      "label": "[    2.888933] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes, linear)"
+    },
+    {
+      "ts": 1772760555175377000,
+      "label": "[    2.898003] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes, linear)"
+    },
+    {
+      "ts": 1772760555175635000,
+      "label": "[    2.902068] software IO TLB: area num 1."
+    },
+    {
+      "ts": 1772760555175903000,
+      "label": "[    3.130023] Fallback order for Node 0: 0"
+    },
+    {
+      "ts": 1772760555176319000,
+      "label": "[    3.130753] Built 1 zonelists, mobility grouping on.  Total pages: 2095747"
+    },
+    {
+      "ts": 1772760555176534000,
+      "label": "[    3.130903] Policy zone: Normal"
+    },
+    {
+      "ts": 1772760555176939000,
+      "label": "[    3.131412] mem auto-init: stack:all(zero), heap alloc:off, heap free:off"
+    },
+    {
+      "ts": 1772760555177330000,
+      "label": "[    3.838793] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=1, Nodes=1"
+    },
+    {
+      "ts": 1772760555177577000,
+      "label": "[    3.875281] Dynamic Preempt: voluntary"
+    },
+    {
+      "ts": 1772760555177934000,
+      "label": "[    3.882668] rcu: Preemptible hierarchical RCU implementation."
+    },
+    {
+      "ts": 1772760555178227000,
+      "label": "[    3.882734] rcu: \tRCU event tracing is enabled."
+    },
+    {
+      "ts": 1772760555178626000,
+      "label": "[    3.882820] rcu: \tRCU restricting CPUs from NR_CPUS=64 to nr_cpu_ids=1."
+    },
+    {
+      "ts": 1772760555178939000,
+      "label": "[    3.883154] \tTrampoline variant of Tasks RCU enabled."
+    },
+    {
+      "ts": 1772760555179383000,
+      "label": "[    3.883388] rcu: RCU calculated value of scheduler-enlistment delay is 10 jiffies."
+    },
+    {
+      "ts": 1772760555179792000,
+      "label": "[    3.883533] rcu: Adjusting geometry for rcu_fanout_leaf=16, nr_cpu_ids=1"
+    },
+    {
+      "ts": 1772760555180305000,
+      "label": "[    3.885944] RCU Tasks: Setting shift to 0 and lim to 1 rcu_task_cb_adjust=1 rcu_task_cpu_ids=1."
+    },
+    {
+      "ts": 1772760555180667000,
+      "label": "[    3.886624] NR_IRQS: 4352, nr_irqs: 256, preallocated irqs: 16"
+    },
+    {
+      "ts": 1772760555181084000,
+      "label": "[    3.907911] rcu: srcu_init: Setting srcu_struct sizes based on contention."
+    },
+    {
+      "ts": 1772760555181378000,
+      "label": "[    3.918894] Console: colour dummy device 80x25"
+    },
+    {
+      "ts": 1772760555181689000,
+      "label": "[    3.922624] printk: legacy console [ttyS0] enabled"
+    },
+    {
+      "ts": 1772760555184288000,
+      "label": "[    3.977958] ACPI: Core revision 20250404"
+    },
+    {
+      "ts": 1772760555197702000,
+      "label": "[    3.991000] clocksource: hpet: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604467 ns"
+    },
+    {
+      "ts": 1772760555206674000,
+      "label": "[    4.000299] APIC: Switch to symmetric I/O mode setup"
+    },
+    {
+      "ts": 1772760555207731000,
+      "label": "[    4.001320] x2apic: IRQ remapping doesn't support X2APIC mode"
+    },
+    {
+      "ts": 1772760555218709000,
+      "label": "[    4.012139] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1"
+    },
+    {
+      "ts": 1772760555261610000,
+      "label": "[    4.054826] clocksource: tsc-early: mask: 0xffffffffffffffff max_cycles: 0x2c480814141, max_idle_ns: 440795329580 ns"
+    },
+    {
+      "ts": 1772760555263353000,
+      "label": "[    4.056361] Calibrating delay loop (skipped), value calculated using timer frequency.. 6144.04 BogoMIPS (lpj=30720200)"
+    },
+    {
+      "ts": 1772760555275270000,
+      "label": "[    4.059822] x86/cpu: User Mode Instruction Prevention (UMIP) activated"
+    },
+    {
+      "ts": 1772760555285010000,
+      "label": "[    4.079983] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0"
+    },
+    {
+      "ts": 1772760555285528000,
+      "label": "[    4.080634] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0, 1GB 0"
+    },
+    {
+      "ts": 1772760555291000000,
+      "label": "[    4.084537] mitigations: Enabled attack vectors: user_kernel, user_user, SMT mitigations: auto"
+    },
+    {
+      "ts": 1772760555292215000,
+      "label": "[    4.087215] Speculative Store Bypass: Vulnerable"
+    },
+    {
+      "ts": 1772760555292921000,
+      "label": "[    4.088116] Spectre V2 : Mitigation: Retpolines"
+    },
+    {
+      "ts": 1772760555293788000,
+      "label": "[    4.088734] Spectre V1 : Mitigation: usercopy/swapgs barriers and __user pointer sanitization"
+    },
+    {
+      "ts": 1772760555294560000,
+      "label": "[    4.089562] Spectre V2 : Spectre v2 / SpectreRSB: Filling RSB on context switch and VMEXIT"
+    },
+    {
+      "ts": 1772760555308452000,
+      "label": "[    4.093537] x86/fpu: Supporting XSAVE feature 0x001: 'x87 floating point registers'"
+    },
+    {
+      "ts": 1772760555309714000,
+      "label": "[    4.101521] x86/fpu: Supporting XSAVE feature 0x002: 'SSE registers'"
+    },
+    {
+      "ts": 1772760555310226000,
+      "label": "[    4.102083] x86/fpu: Supporting XSAVE feature 0x004: 'AVX registers'"
+    },
+    {
+      "ts": 1772760555310861000,
+      "label": "[    4.105933] x86/fpu: Supporting XSAVE feature 0x008: 'MPX bounds registers'"
+    },
+    {
+      "ts": 1772760555311443000,
+      "label": "[    4.106458] x86/fpu: Supporting XSAVE feature 0x010: 'MPX CSR'"
+    },
+    {
+      "ts": 1772760555312041000,
+      "label": "[    4.107043] x86/fpu: Supporting XSAVE feature 0x200: 'Protection Keys User registers'"
+    },
+    {
+      "ts": 1772760555312864000,
+      "label": "[    4.107832] x86/fpu: xstate_offset[2]:  576, xstate_sizes[2]:  256"
+    },
+    {
+      "ts": 1772760555313424000,
+      "label": "[    4.108495] x86/fpu: xstate_offset[3]:  960, xstate_sizes[3]:   64"
+    },
+    {
+      "ts": 1772760555313940000,
+      "label": "[    4.109022] x86/fpu: xstate_offset[4]: 1024, xstate_sizes[4]:   64"
+    },
+    {
+      "ts": 1772760555314444000,
+      "label": "[    4.109534] x86/fpu: xstate_offset[9]: 2688, xstate_sizes[9]:    8"
+    },
+    {
+      "ts": 1772760555315241000,
+      "label": "[    4.110090] x86/fpu: Enabled xstate features 0x21f, context size is 2696 bytes, using 'standard' format."
+    },
+    {
+      "ts": 1772760557245563000,
+      "label": "[    6.039806] Freeing SMP alternatives memory: 52K"
+    },
+    {
+      "ts": 1772760557246345000,
+      "label": "[    6.041544] pid_max: default: 32768 minimum: 301"
+    },
+    {
+      "ts": 1772760557257777000,
+      "label": "[    6.051661] LSM: initializing lsm=capability,selinux"
+    },
+    {
+      "ts": 1772760557261235000,
+      "label": "[    6.056575] SELinux:  Initializing."
+    },
+    {
+      "ts": 1772760557279094000,
+      "label": "[    6.074179] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)"
+    },
+    {
+      "ts": 1772760557280154000,
+      "label": "[    6.075230] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes, linear)"
+    },
+    {
+      "ts": 1772760557486431000,
+      "label": "[    6.265842] smpboot: CPU0: AMD QEMU TCG CPU version 2.5+ (family: 0x6, model: 0x6, stepping: 0x3)"
+    },
+    {
+      "ts": 1772760557518235000,
+      "label": "[    6.288042] Performance Events: PMU not available due to virtualization, using software events only."
+    },
+    {
+      "ts": 1772760557519828000,
+      "label": "[    6.290541] signal: max sigframe size: 3632"
+    },
+    {
+      "ts": 1772760557523389000,
+      "label": "[    6.294081] rcu: Hierarchical SRCU implementation."
+    },
+    {
+      "ts": 1772760557523816000,
+      "label": "[    6.294483] rcu: \tMax phase no-delay instances is 1000."
+    },
+    {
+      "ts": 1772760557544025000,
+      "label": "[    6.314635] smp: Bringing up secondary CPUs ..."
+    },
+    {
+      "ts": 1772760557547740000,
+      "label": "[    6.318429] smp: Brought up 1 node, 1 CPU"
+    },
+    {
+      "ts": 1772760557548360000,
+      "label": "[    6.318946] smpboot: Total of 1 processors activated (6144.04 BogoMIPS)"
+    },
+    {
+      "ts": 1772760557562668000,
+      "label": "[    6.332709] Memory: 8132536K/8382988K available (17567K kernel code, 1663K rwdata, 6204K rodata, 2588K init, 636K bss, 246556K reserved, 0K cma-reserved)"
+    },
+    {
+      "ts": 1772760557591193000,
+      "label": "[    6.361946] devtmpfs: initialized"
+    },
+    {
+      "ts": 1772760557622854000,
+      "label": "[    6.393197] ACPI: PM: Registering ACPI NVS region [mem 0x00800000-0x00807fff] (32768 bytes)"
+    },
+    {
+      "ts": 1772760557623551000,
+      "label": "[    6.394011] ACPI: PM: Registering ACPI NVS region [mem 0x0080b000-0x0080bfff] (4096 bytes)"
+    },
+    {
+      "ts": 1772760557624107000,
+      "label": "[    6.394606] ACPI: PM: Registering ACPI NVS region [mem 0x00811000-0x008fffff] (978944 bytes)"
+    },
+    {
+      "ts": 1772760557625547000,
+      "label": "[    6.395964] ACPI: PM: Registering ACPI NVS region [mem 0xbfb7f000-0xbfbfefff] (524288 bytes)"
+    },
+    {
+      "ts": 1772760557626461000,
+      "label": "[    6.396904] ACPI: PM: Registering ACPI NVS region [mem 0xbfeb3000-0xbfeb4fff] (8192 bytes)"
+    },
+    {
+      "ts": 1772760557627046000,
+      "label": "[    6.397481] ACPI: PM: Registering ACPI NVS region [mem 0xbff78000-0xbfffffff] (557056 bytes)"
+    },
+    {
+      "ts": 1772760557633990000,
+      "label": "[    6.404144] clocksource: jiffies: mask: 0xffffffff max_cycles: 0xffffffff, max_idle_ns: 19112604462750000 ns"
+    },
+    {
+      "ts": 1772760557636961000,
+      "label": "[    6.406291] posixtimers hash table entries: 512 (order: 1, 8192 bytes, linear)"
+    },
+    {
+      "ts": 1772760557638119000,
+      "label": "[    6.407389] futex hash table entries: 256 (16384 bytes on 1 NUMA nodes, total 16 KiB, linear)."
+    },
+    {
+      "ts": 1772760557645638000,
+      "label": "[    6.414403] PM: RTC time: 01:29:16, date: 2026-03-06"
+    },
+    {
+      "ts": 1772760557657561000,
+      "label": "[    6.428157] NET: Registered PF_NETLINK/PF_ROUTE protocol family"
+    },
+    {
+      "ts": 1772760557670576000,
+      "label": "[    6.441209] audit: initializing netlink subsys (disabled)"
+    },
+    {
+      "ts": 1772760557675145000,
+      "label": "[    6.445604] audit: type=2000 audit(1772760556.450:1): state=initialized audit_enabled=0 res=1"
+    },
+    {
+      "ts": 1772760557688998000,
+      "label": "[    6.458561] thermal_sys: Registered thermal governor 'step_wise'"
+    },
+    {
+      "ts": 1772760557689214000,
+      "label": "[    6.459598] cpuidle: using governor menu"
+    },
+    {
+      "ts": 1772760557701272000,
+      "label": "[    6.471890] PCI: Using configuration type 1 for base access"
+    },
+    {
+      "ts": 1772760557711941000,
+      "label": "[    6.482449] kprobes: kprobe jump-optimization is enabled. All kprobes are optimized if possible."
+    },
+    {
+      "ts": 1772760557718726000,
+      "label": "[    6.489293] HugeTLB: allocation took 0ms with hugepage_allocation_threads=1"
+    },
+    {
+      "ts": 1772760557720126000,
+      "label": "[    6.490705] HugeTLB: registered 2.00 MiB page size, pre-allocated 0 pages"
+    },
+    {
+      "ts": 1772760557720599000,
+      "label": "[    6.491216] HugeTLB: 28 KiB vmemmap can be freed for a 2.00 MiB page"
+    },
+    {
+      "ts": 1772760557737275000,
+      "label": "[    6.507959] ACPI: Added _OSI(Module Device)"
+    },
+    {
+      "ts": 1772760557737683000,
+      "label": "[    6.508374] ACPI: Added _OSI(Processor Device)"
+    },
+    {
+      "ts": 1772760557738085000,
+      "label": "[    6.508747] ACPI: Added _OSI(Processor Aggregator Device)"
+    },
+    {
+      "ts": 1772760557906321000,
+      "label": "[    6.676727] ACPI: 1 ACPI AML tables successfully acquired and loaded"
+    },
+    {
+      "ts": 1772760557975473000,
+      "label": "[    6.746211] ACPI: Interpreter enabled"
+    },
+    {
+      "ts": 1772760557978664000,
+      "label": "[    6.749395] ACPI: PM: (supports S0 S3 S4 S5)"
+    },
+    {
+      "ts": 1772760557979090000,
+      "label": "[    6.749807] ACPI: Using IOAPIC for interrupt routing"
+    },
+    {
+      "ts": 1772760557980826000,
+      "label": "[    6.751296] PCI: Using host bridge windows from ACPI; if necessary, use \"pci=nocrs\" and report a bug"
+    },
+    {
+      "ts": 1772760557981277000,
+      "label": "[    6.751937] PCI: Using E820 reservations for host bridge windows"
+    },
+    {
+      "ts": 1772760557993292000,
+      "label": "[    6.763828] ACPI: Enabled 2 GPEs in block 00 to 0F"
+    },
+    {
+      "ts": 1772760558315809000,
+      "label": "[    7.085654] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])"
+    },
+    {
+      "ts": 1772760558317496000,
+      "label": "[    7.087240] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI HPX-Type3]"
+    },
+    {
+      "ts": 1772760558318316000,
+      "label": "[    7.088164] acpi PNP0A03:00: _OSC: not requesting OS control; OS requires [ExtendedConfig ASPM ClockPM MSI]"
+    },
+    {
+      "ts": 1772760558322867000,
+      "label": "[    7.092317] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended configuration space under this bridge"
+    },
+    {
+      "ts": 1772760558336853000,
+      "label": "[    7.107556] PCI host bridge to bus 0000:00"
+    },
+    {
+      "ts": 1772760558338147000,
+      "label": "[    7.108510] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]"
+    },
+    {
+      "ts": 1772760558338724000,
+      "label": "[    7.109242] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]"
+    },
+    {
+      "ts": 1772760558339374000,
+      "label": "[    7.109784] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]"
+    },
+    {
+      "ts": 1772760558339948000,
+      "label": "[    7.110435] pci_bus 0000:00: root bus resource [mem 0xc0000000-0xfebfffff window]"
+    },
+    {
+      "ts": 1772760558340538000,
+      "label": "[    7.111006] pci_bus 0000:00: root bus resource [mem 0xc000000000-0xc07fffffff window]"
+    },
+    {
+      "ts": 1772760558341268000,
+      "label": "[    7.111859] pci_bus 0000:00: root bus resource [bus 00-ff]"
+    },
+    {
+      "ts": 1772760558344985000,
+      "label": "[    7.115390] pci 0000:00:00.0: [8086:1237] type 00 class 0x060000 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558357816000,
+      "label": "[    7.128210] pci 0000:00:01.0: [8086:7000] type 00 class 0x060100 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558364082000,
+      "label": "[    7.134480] pci 0000:00:01.1: [8086:7010] type 00 class 0x010180 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558365719000,
+      "label": "[    7.136264] pci 0000:00:01.1: BAR 4 [io  0xc0c0-0xc0cf]"
+    },
+    {
+      "ts": 1772760558366396000,
+      "label": "[    7.136901] pci 0000:00:01.1: BAR 0 [io  0x01f0-0x01f7]: legacy IDE quirk"
+    },
+    {
+      "ts": 1772760558366920000,
+      "label": "[    7.137467] pci 0000:00:01.1: BAR 1 [io  0x03f6]: legacy IDE quirk"
+    },
+    {
+      "ts": 1772760558367512000,
+      "label": "[    7.138016] pci 0000:00:01.1: BAR 2 [io  0x0170-0x0177]: legacy IDE quirk"
+    },
+    {
+      "ts": 1772760558368033000,
+      "label": "[    7.138579] pci 0000:00:01.1: BAR 3 [io  0x0376]: legacy IDE quirk"
+    },
+    {
+      "ts": 1772760558373824000,
+      "label": "[    7.144204] pci 0000:00:01.3: [8086:7113] type 00 class 0x068000 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558375495000,
+      "label": "[    7.145974] pci 0000:00:01.3: quirk: [io  0xb000-0xb03f] claimed by PIIX4 ACPI"
+    },
+    {
+      "ts": 1772760558376170000,
+      "label": "[    7.146652] pci 0000:00:01.3: quirk: [io  0xb100-0xb10f] claimed by PIIX4 SMB"
+    },
+    {
+      "ts": 1772760558382123000,
+      "label": "[    7.152520] pci 0000:00:02.0: [1af4:1000] type 00 class 0x020000 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558384012000,
+      "label": "[    7.154585] pci 0000:00:02.0: BAR 0 [io  0xc0a0-0xc0bf]"
+    },
+    {
+      "ts": 1772760558384529000,
+      "label": "[    7.155089] pci 0000:00:02.0: BAR 1 [mem 0xc0042000-0xc0042fff]"
+    },
+    {
+      "ts": 1772760558385965000,
+      "label": "[    7.155842] pci 0000:00:02.0: BAR 4 [mem 0xc000000000-0xc000003fff 64bit pref]"
+    },
+    {
+      "ts": 1772760558386546000,
+      "label": "[    7.156394] pci 0000:00:02.0: ROM [mem 0xfffc0000-0xffffffff pref]"
+    },
+    {
+      "ts": 1772760558448906000,
+      "label": "[    7.219264] pci 0000:00:03.0: [1af4:1009] type 00 class 0x000200 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558450814000,
+      "label": "[    7.221369] pci 0000:00:03.0: BAR 0 [io  0xc080-0xc09f]"
+    },
+    {
+      "ts": 1772760558451328000,
+      "label": "[    7.221907] pci 0000:00:03.0: BAR 1 [mem 0xc0041000-0xc0041fff]"
+    },
+    {
+      "ts": 1772760558451931000,
+      "label": "[    7.222427] pci 0000:00:03.0: BAR 4 [mem 0xc000004000-0xc000007fff 64bit pref]"
+    },
+    {
+      "ts": 1772760558510901000,
+      "label": "[    7.281292] pci 0000:00:04.0: [1af4:1001] type 00 class 0x010000 conventional PCI endpoint"
+    },
+    {
+      "ts": 1772760558512566000,
+      "label": "[    7.283151] pci 0000:00:04.0: BAR 0 [io  0xc000-0xc07f]"
+    },
+    {
+      "ts": 1772760558513073000,
+      "label": "[    7.283656] pci 0000:00:04.0: BAR 1 [mem 0xc0040000-0xc0040fff]"
+    },
+    {
+      "ts": 1772760558513673000,
+      "label": "[    7.284172] pci 0000:00:04.0: BAR 4 [mem 0xc000008000-0xc00000bfff 64bit pref]"
+    },
+    {
+      "ts": 1772760558595330000,
+      "label": "[    7.365755] ACPI: PCI: Interrupt link LNKA configured for IRQ 10"
+    },
+    {
+      "ts": 1772760558602347000,
+      "label": "[    7.372841] ACPI: PCI: Interrupt link LNKB configured for IRQ 10"
+    },
+    {
+      "ts": 1772760558609072000,
+      "label": "[    7.379651] ACPI: PCI: Interrupt link LNKC configured for IRQ 11"
+    },
+    {
+      "ts": 1772760558615740000,
+      "label": "[    7.386324] ACPI: PCI: Interrupt link LNKD configured for IRQ 11"
+    },
+    {
+      "ts": 1772760558618917000,
+      "label": "[    7.389500] ACPI: PCI: Interrupt link LNKS configured for IRQ 9"
+    },
+    {
+      "ts": 1772760558638011000,
+      "label": "[    7.408647] iommu: Default domain type: Translated"
+    },
+    {
+      "ts": 1772760558638480000,
+      "label": "[    7.409075] iommu: DMA domain TLB invalidation policy: lazy mode"
+    },
+    {
+      "ts": 1772760558643519000,
+      "label": "[    7.414226] SCSI subsystem initialized"
+    },
+    {
+      "ts": 1772760558648974000,
+      "label": "[    7.419652] ACPI: bus type USB registered"
+    },
+    {
+      "ts": 1772760558651193000,
+      "label": "[    7.421762] usbcore: registered new interface driver usbfs"
+    },
+    {
+      "ts": 1772760558652570000,
+      "label": "[    7.423174] usbcore: registered new interface driver hub"
+    },
+    {
+      "ts": 1772760558653464000,
+      "label": "[    7.424074] usbcore: registered new device driver usb"
+    },
+    {
+      "ts": 1772760558655370000,
+      "label": "[    7.426017] pps_core: LinuxPPS API ver. 1 registered"
+    },
+    {
+      "ts": 1772760558655955000,
+      "label": "[    7.426416] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>"
+    },
+    {
+      "ts": 1772760558656469000,
+      "label": "[    7.427201] PTP clock support registered"
+    },
+    {
+      "ts": 1772760558664354000,
+      "label": "[    7.435003] efivars: Registered efivars operations"
+    },
+    {
+      "ts": 1772760558667884000,
+      "label": "[    7.438428] Advanced Linux Sound Architecture Driver Initialized."
+    },
+    {
+      "ts": 1772760558691662000,
+      "label": "[    7.462388] NetLabel: Initializing"
+    },
+    {
+      "ts": 1772760558692020000,
+      "label": "[    7.462707] NetLabel:  domain hash size = 128"
+    },
+    {
+      "ts": 1772760558692412000,
+      "label": "[    7.463057] NetLabel:  protocols = UNLABELED CIPSOv4 CALIPSO"
+    },
+    {
+      "ts": 1772760558694848000,
+      "label": "[    7.465463] NetLabel:  unlabeled traffic allowed by default"
+    },
+    {
+      "ts": 1772760558704250000,
+      "label": "[    7.474907] PCI: Using ACPI for IRQ routing"
+    },
+    {
+      "ts": 1772760558712089000,
+      "label": "[    7.482871] vgaarb: loaded"
+    },
+    {
+      "ts": 1772760558715956000,
+      "label": "[    7.486230] hpet0: at MMIO 0xfed00000, IRQs 2, 8, 0"
+    },
+    {
+      "ts": 1772760558716455000,
+      "label": "[    7.487018] hpet0: 3 comparators, 64-bit 100.000000 MHz counter"
+    },
+    {
+      "ts": 1772760558722502000,
+      "label": "[    7.493130] clocksource: Switched to clocksource tsc-early"
+    },
+    {
+      "ts": 1772760558729360000,
+      "label": "[    7.495842] VFS: Disk quotas dquot_6.6.0"
+    },
+    {
+      "ts": 1772760558730192000,
+      "label": "[    7.495842] VFS: Dquot-cache hash table entries: 512 (order 0, 4096 bytes)"
+    },
+    {
+      "ts": 1772760558737591000,
+      "label": "[    7.501593] pnp: PnP ACPI init"
+    },
+    {
+      "ts": 1772760558769036000,
+      "label": "[    7.532958] pnp: PnP ACPI: found 5 devices"
+    },
+    {
+      "ts": 1772760558893375000,
+      "label": "[    7.656787] clocksource: acpi_pm: mask: 0xffffff max_cycles: 0xffffff, max_idle_ns: 2085701024 ns"
+    },
+    {
+      "ts": 1772760558895606000,
+      "label": "[    7.659492] NET: Registered PF_INET protocol family"
+    },
+    {
+      "ts": 1772760558906141000,
+      "label": "[    7.669860] IP idents hash table entries: 131072 (order: 8, 1048576 bytes, linear)"
+    },
+    {
+      "ts": 1772760559040694000,
+      "label": "[    7.804344] tcp_listen_portaddr_hash hash table entries: 4096 (order: 4, 65536 bytes, linear)"
+    },
+    {
+      "ts": 1772760559042033000,
+      "label": "[    7.805751] Table-perturb hash table entries: 65536 (order: 6, 262144 bytes, linear)"
+    },
+    {
+      "ts": 1772760559042824000,
+      "label": "[    7.806523] TCP established hash table entries: 65536 (order: 7, 524288 bytes, linear)"
+    },
+    {
+      "ts": 1772760559056768000,
+      "label": "[    7.820452] TCP bind hash table entries: 65536 (order: 9, 2097152 bytes, linear)"
+    },
+    {
+      "ts": 1772760559072344000,
+      "label": "[    7.836102] TCP: Hash tables configured (established 65536 bind 65536)"
+    },
+    {
+      "ts": 1772760559074730000,
+      "label": "[    7.838454] UDP hash table entries: 4096 (order: 6, 262144 bytes, linear)"
+    },
+    {
+      "ts": 1772760559077871000,
+      "label": "[    7.841568] UDP-Lite hash table entries: 4096 (order: 6, 262144 bytes, linear)"
+    },
+    {
+      "ts": 1772760559083508000,
+      "label": "[    7.847360] NET: Registered PF_UNIX/PF_LOCAL protocol family"
+    },
+    {
+      "ts": 1772760559090342000,
+      "label": "[    7.854178] RPC: Registered named UNIX socket transport module."
+    },
+    {
+      "ts": 1772760559090750000,
+      "label": "[    7.854677] RPC: Registered udp transport module."
+    },
+    {
+      "ts": 1772760559091100000,
+      "label": "[    7.855032] RPC: Registered tcp transport module."
+    },
+    {
+      "ts": 1772760559091498000,
+      "label": "[    7.855380] RPC: Registered tcp-with-tls transport module."
+    },
+    {
+      "ts": 1772760559091945000,
+      "label": "[    7.855778] RPC: Registered tcp NFSv4.1 backchannel transport module."
+    },
+    {
+      "ts": 1772760559116237000,
+      "label": "[    7.879812] pci 0000:00:02.0: ROM [mem 0xfffc0000-0xffffffff pref]: can't claim; no compatible bridge window"
+    },
+    {
+      "ts": 1772760559119432000,
+      "label": "[    7.883131] pci 0000:00:02.0: ROM [mem 0xc0000000-0xc003ffff pref]: assigned"
+    },
+    {
+      "ts": 1772760559120609000,
+      "label": "[    7.884382] pci_bus 0000:00: resource 4 [io  0x0000-0x0cf7 window]"
+    },
+    {
+      "ts": 1772760559121131000,
+      "label": "[    7.884909] pci_bus 0000:00: resource 5 [io  0x0d00-0xffff window]"
+    },
+    {
+      "ts": 1772760559121726000,
+      "label": "[    7.885420] pci_bus 0000:00: resource 6 [mem 0x000a0000-0x000bffff window]"
+    },
+    {
+      "ts": 1772760559122285000,
+      "label": "[    7.886017] pci_bus 0000:00: resource 7 [mem 0xc0000000-0xfebfffff window]"
+    },
+    {
+      "ts": 1772760559122878000,
+      "label": "[    7.886574] pci_bus 0000:00: resource 8 [mem 0xc000000000-0xc07fffffff window]"
+    },
+    {
+      "ts": 1772760559127789000,
+      "label": "[    7.891609] pci 0000:00:01.0: PIIX3: Enabling Passive Release"
+    },
+    {
+      "ts": 1772760559128444000,
+      "label": "[    7.892279] pci 0000:00:00.0: Limiting direct PCI/PCI transfers"
+    },
+    {
+      "ts": 1772760559130031000,
+      "label": "[    7.893957] PCI: CLS 0 bytes, default 64"
+    },
+    {
+      "ts": 1772760559139860000,
+      "label": "[    7.903703] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)"
+    },
+    {
+      "ts": 1772760559140523000,
+      "label": "[    7.904162] software IO TLB: mapped [mem 0x00000000b7f6c000-0x00000000bbf6c000] (64MB)"
+    },
+    {
+      "ts": 1772760559172347000,
+      "label": "[    7.936263] Initialise system trusted keyrings"
+    },
+    {
+      "ts": 1772760559176902000,
+      "label": "[    7.940707] workingset: timestamp_bits=56 max_order=21 bucket_order=0"
+    },
+    {
+      "ts": 1772760559188000000,
+      "label": "[    7.951887] NFS: Registering the id_resolver key type"
+    },
+    {
+      "ts": 1772760559188829000,
+      "label": "[    7.952773] Key type id_resolver registered"
+    },
+    {
+      "ts": 1772760559189186000,
+      "label": "[    7.953151] Key type id_legacy registered"
+    },
+    {
+      "ts": 1772760559192077000,
+      "label": "[    7.955950] 9p: Installing v9fs 9p2000 file system support"
+    },
+    {
+      "ts": 1772760559959421000,
+      "label": "[    8.723275] Key type asymmetric registered"
+    },
+    {
+      "ts": 1772760559959914000,
+      "label": "[    8.723782] Asymmetric key parser 'x509' registered"
+    },
+    {
+      "ts": 1772760559961272000,
+      "label": "[    8.724986] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 251)"
+    },
+    {
+      "ts": 1772760559962834000,
+      "label": "[    8.726648] io scheduler mq-deadline registered"
+    },
+    {
+      "ts": 1772760559963448000,
+      "label": "[    8.727357] io scheduler kyber registered"
+    },
+    {
+      "ts": 1772760559975877000,
+      "label": "[    8.739583] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0"
+    },
+    {
+      "ts": 1772760559986048000,
+      "label": "[    8.749944] ACPI: button: Power Button [PWRF]"
+    },
+    {
+      "ts": 1772760560106623000,
+      "label": "[    8.870465] ACPI: \\_SB_.LNKB: Enabled at IRQ 10"
+    },
+    {
+      "ts": 1772760560183638000,
+      "label": "[    8.947393] tsc: Refined TSC clocksource calibration: 3071.962 MHz"
+    },
+    {
+      "ts": 1772760560184925000,
+      "label": "[    8.948495] clocksource: tsc: mask: 0xffffffffffffffff max_cycles: 0x2c47d106cee, max_idle_ns: 440795220100 ns"
+    },
+    {
+      "ts": 1772760560185616000,
+      "label": "[    8.949495] clocksource: Switched to clocksource tsc"
+    },
+    {
+      "ts": 1772760560214513000,
+      "label": "[    8.978265] ACPI: \\_SB_.LNKC: Enabled at IRQ 11"
+    },
+    {
+      "ts": 1772760560315798000,
+      "label": "[    9.079564] ACPI: \\_SB_.LNKD: Enabled at IRQ 11"
+    },
+    {
+      "ts": 1772760560321856000,
+      "label": "[    9.085582] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled"
+    },
+    {
+      "ts": 1772760560332733000,
+      "label": "[    9.096305] 00:03: ttyS0 at I/O 0x3f8 (irq = 4, base_baud = 115200) is a 16550A"
+    },
+    {
+      "ts": 1772760560365521000,
+      "label": "[    9.129364] Non-volatile memory driver v1.3"
+    },
+    {
+      "ts": 1772760560365982000,
+      "label": "[    9.129812] Linux agpgart interface v0.103"
+    },
+    {
+      "ts": 1772760560372786000,
+      "label": "[    9.136542] ACPI: bus type drm_connector registered"
+    },
+    {
+      "ts": 1772760560464395000,
+      "label": "[    9.228274] loop: module loaded"
+    },
+    {
+      "ts": 1772760560466741000,
+      "label": "[    9.230450] virtio_blk virtio2: 1/0/0 default/read/poll queues"
+    },
+    {
+      "ts": 1772760560503696000,
+      "label": "[    9.267236] virtio_blk virtio2: [vda] 20971520 512-byte logical blocks (10.7 GB/10.0 GiB)"
+    },
+    {
+      "ts": 1772760560600628000,
+      "label": "[    9.364461] scsi host0: ata_piix"
+    },
+    {
+      "ts": 1772760560607942000,
+      "label": "[    9.371792] scsi host1: ata_piix"
+    },
+    {
+      "ts": 1772760560611124000,
+      "label": "[    9.374755] ata1: PATA max MWDMA2 cmd 0x1f0 ctl 0x3f6 bmdma 0xc0c0 irq 14 lpm-pol 0"
+    },
+    {
+      "ts": 1772760560611703000,
+      "label": "[    9.375351] ata2: PATA max MWDMA2 cmd 0x170 ctl 0x376 bmdma 0xc0c8 irq 15 lpm-pol 0"
+    },
+    {
+      "ts": 1772760560662485000,
+      "label": "[    9.426200] e100: Intel(R) PRO/100 Network Driver"
+    },
+    {
+      "ts": 1772760560662926000,
+      "label": "[    9.426686] e100: Copyright(c) 1999-2006 Intel Corporation"
+    },
+    {
+      "ts": 1772760560664556000,
+      "label": "[    9.428355] e1000: Intel(R) PRO/1000 Network Driver"
+    },
+    {
+      "ts": 1772760560664974000,
+      "label": "[    9.428750] e1000: Copyright (c) 1999-2006 Intel Corporation."
+    },
+    {
+      "ts": 1772760560666242000,
+      "label": "[    9.430052] e1000e: Intel(R) PRO/1000 Network Driver"
+    },
+    {
+      "ts": 1772760560666659000,
+      "label": "[    9.430430] e1000e: Copyright(c) 1999 - 2015 Intel Corporation."
+    },
+    {
+      "ts": 1772760560668034000,
+      "label": "[    9.431927] sky2: driver version 1.30"
+    },
+    {
+      "ts": 1772760560680472000,
+      "label": "[    9.444240] usbcore: registered new interface driver usblp"
+    },
+    {
+      "ts": 1772760560681881000,
+      "label": "[    9.445553] usbcore: registered new interface driver usb-storage"
+    },
+    {
+      "ts": 1772760560685724000,
+      "label": "[    9.449289] i8042: PNP: PS/2 Controller [PNP0303:KBD,PNP0f13:MOU] at 0x60,0x64 irq 1,12"
+    },
+    {
+      "ts": 1772760560692788000,
+      "label": "[    9.456528] serio: i8042 KBD port at 0x60,0x64 irq 1"
+    },
+    {
+      "ts": 1772760560693979000,
+      "label": "[    9.457751] serio: i8042 AUX port at 0x60,0x64 irq 12"
+    },
+    {
+      "ts": 1772760560709894000,
+      "label": "[    9.473489] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1"
+    },
+    {
+      "ts": 1772760560715081000,
+      "label": "[    9.478878] rtc_cmos 00:04: RTC can wake from S4"
+    },
+    {
+      "ts": 1772760560742575000,
+      "label": "[    9.506364] rtc_cmos 00:04: registered as rtc0"
+    },
+    {
+      "ts": 1772760560746015000,
+      "label": "[    9.509687] rtc_cmos 00:04: alarms up to one day, y3k, 242 bytes nvram"
+    },
+    {
+      "ts": 1772760560753997000,
+      "label": "[    9.517531] device-mapper: ioctl: 4.50.0-ioctl (2025-04-28) initialised: dm-devel@lists.linux.dev"
+    },
+    {
+      "ts": 1772760560755056000,
+      "label": "[    9.518751] amd_pstate: the _CPC object is not present in SBIOS or ACPI disabled"
+    },
+    {
+      "ts": 1772760560756374000,
+      "label": "[    9.520176] hid: raw HID events driver (C) Jiri Kosina"
+    },
+    {
+      "ts": 1772760560776824000,
+      "label": "[    9.540565] usbcore: registered new interface driver usbhid"
+    },
+    {
+      "ts": 1772760560777159000,
+      "label": "[    9.541034] usbhid: USB HID core driver"
+    },
+    {
+      "ts": 1772760560848501000,
+      "label": "[    9.612305] Initializing XFRM netlink socket"
+    },
+    {
+      "ts": 1772760560850060000,
+      "label": "[    9.613849] NET: Registered PF_INET6 protocol family"
+    },
+    {
+      "ts": 1772760560870370000,
+      "label": "[    9.634226] Segment Routing with IPv6"
+    },
+    {
+      "ts": 1772760560871292000,
+      "label": "[    9.635160] In-situ OAM (IOAM) with IPv6"
+    },
+    {
+      "ts": 1772760560874325000,
+      "label": "[    9.638087] sit: IPv6, IPv4 and MPLS over IPv4 tunneling driver"
+    },
+    {
+      "ts": 1772760560885301000,
+      "label": "[    9.649083] NET: Registered PF_PACKET protocol family"
+    },
+    {
+      "ts": 1772760560888519000,
+      "label": "[    9.652365] 9pnet: Installing 9P2000 support"
+    },
+    {
+      "ts": 1772760560894056000,
+      "label": "[    9.657887] Key type dns_resolver registered"
+    },
+    {
+      "ts": 1772760560902170000,
+      "label": "[    9.665998] IPI shorthand broadcast: enabled"
+    },
+    {
+      "ts": 1772760561189490000,
+      "label": "[    9.953059] input: ImExPS/2 Generic Explorer Mouse as /devices/platform/i8042/serio1/input/input3"
+    },
+    {
+      "ts": 1772760561271983000,
+      "label": "[   10.035543] sched_clock: Marking stable (9950063096, 76838016)->(10056654824, -29753712)"
+    },
+    {
+      "ts": 1772760561279871000,
+      "label": "[   10.043677] registered taskstats version 1"
+    },
+    {
+      "ts": 1772760561280282000,
+      "label": "[   10.044097] Loading compiled-in X.509 certificates"
+    },
+    {
+      "ts": 1772760561442197000,
+      "label": "[   10.206029] Demotion targets for Node 0: null"
+    },
+    {
+      "ts": 1772760561456791000,
+      "label": "[   10.220617] PM:   Magic number: 2:460:457"
+    },
+    {
+      "ts": 1772760561457998000,
+      "label": "[   10.221845] netconsole: network logging started"
+    },
+    {
+      "ts": 1772760561464448000,
+      "label": "[   10.228105] cfg80211: Loading compiled-in X.509 certificates for regulatory database"
+    },
+    {
+      "ts": 1772760561480075000,
+      "label": "[   10.243766] kworker/u4:1 (51) used greatest stack depth: 13976 bytes left"
+    },
+    {
+      "ts": 1772760561504296000,
+      "label": "[   10.268066] Loaded X.509 cert 'sforshee: 00b28ddf47aef9cea7'"
+    },
+    {
+      "ts": 1772760561510903000,
+      "label": "[   10.274566] Loaded X.509 cert 'wens: 61c038651aabdcf94bd0ac7ff06c7248db18c600'"
+    },
+    {
+      "ts": 1772760561511784000,
+      "label": "[   10.275669] ALSA device list:"
+    },
+    {
+      "ts": 1772760561515931000,
+      "label": "[   10.279516] faux_driver regulatory: Direct firmware load for regulatory.db failed with error -2"
+    },
+    {
+      "ts": 1772760561516626000,
+      "label": "[   10.280471] cfg80211: failed to load regulatory.db"
+    },
+    {
+      "ts": 1772760561518010000,
+      "label": "[   10.281915]   No soundcards found."
+    },
+    {
+      "ts": 1772760561534857000,
+      "label": "[   10.298533] check access for rdinit=/init failed: -2, ignoring"
+    },
+    {
+      "ts": 1772760561535323000,
+      "label": "[   10.299253] md: Waiting for all devices to be available before autodetect"
+    },
+    {
+      "ts": 1772760561535552000,
+      "label": "[   10.299512] md: If you don't use raid, use raid=noautodetect"
+    },
+    {
+      "ts": 1772760561535826000,
+      "label": "[   10.299817] md: Autodetecting RAID arrays."
+    },
+    {
+      "ts": 1772760561536029000,
+      "label": "[   10.300045] md: autorun ..."
+    },
+    {
+      "ts": 1772760561536263000,
+      "label": "[   10.300271] md: ... autorun DONE."
+    },
+    {
+      "ts": 1772760562116227000,
+      "label": "[   10.879560] EXT4-fs (vda): mounted filesystem 02183a81-3503-4811-90a3-5eba80ca9766 r/w with ordered data mode. Quota mode: none."
+    },
+    {
+      "ts": 1772760562117135000,
+      "label": "[   10.881024] VFS: Mounted root (ext4 filesystem) on device 253:0."
+    },
+    {
+      "ts": 1772760562120562000,
+      "label": "[   10.884561] devtmpfs: mounted"
+    },
+    {
+      "ts": 1772760562201050000,
+      "label": "[   10.964933] Freeing unused kernel image (initmem) memory: 2588K"
+    },
+    {
+      "ts": 1772760562263819000,
+      "label": "[   11.027712] Write protecting the kernel read-only data: 26624k"
+    },
+    {
+      "ts": 1772760562301806000,
+      "label": "[   11.065663] Freeing unused kernel image (text/rodata gap) memory: 864K"
+    },
+    {
+      "ts": 1772760562317302000,
+      "label": "[   11.081166] Freeing unused kernel image (rodata/data gap) memory: 1988K"
+    },
+    {
+      "ts": 1772760565540275000,
+      "label": "[   14.304103] x86/mm: Checked W+X mappings: passed, no W+X pages found."
+    },
+    {
+      "ts": 1772760565747568000,
+      "label": "[   14.511510] Run /init as init process"
+    },
+    {
+      "ts": 1772760566231990000,
+      "label": "+ export PATH=/usr/bin:/bin:/sbin"
+    },
+    {
+      "ts": 1772760566234349000,
+      "label": "+ PATH=/usr/bin:/bin:/sbin"
+    },
+    {
+      "ts": 1772760566236964000,
+      "label": "+ mount -t proc none /proc"
+    },
+    {
+      "ts": 1772760566401483000,
+      "label": "[   15.165301] mount (57) used greatest stack depth: 12920 bytes left"
+    },
+    {
+      "ts": 1772760566410480000,
+      "label": "+ mount -t sysfs none /sys"
+    },
+    {
+      "ts": 1772760566494911000,
+      "label": "+ mkdir /dev/pts"
+    },
+    {
+      "ts": 1772760566554353000,
+      "label": "[   15.318195] mkdir (59) used greatest stack depth: 12840 bytes left"
+    },
+    {
+      "ts": 1772760566557333000,
+      "label": "+ mount devpts /dev/pts -t devpts"
+    },
+    {
+      "ts": 1772760566627151000,
+      "label": "+ ln -s /proc/self/fd /dev/fd"
+    },
+    {
+      "ts": 1772760566672195000,
+      "label": "+ ln -s /proc/self/fd/0 /dev/stdin"
+    },
+    {
+      "ts": 1772760566709963000,
+      "label": "+ ln -s /proc/self/fd/1 /dev/stdout"
+    },
+    {
+      "ts": 1772760566746950000,
+      "label": "+ ln -s /proc/self/fd/2 /dev/stderr"
+    },
+    {
+      "ts": 1772760566784618000,
+      "label": "+ hostname -F /hostname"
+    },
+    {
+      "ts": 1772760566830979000,
+      "label": "+ mount -t 9p -o trans=virtio host /host"
+    },
+    {
+      "ts": 1772760566941056000,
+      "label": "+ grep -q eth0"
+    },
+    {
+      "ts": 1772760566946295000,
+      "label": "+ ifconfig -a"
+    },
+    {
+      "ts": 1772760567085971000,
+      "label": "[   15.849811] grep (68) used greatest stack depth: 12456 bytes left"
+    },
+    {
+      "ts": 1772760567088640000,
+      "label": "+ ifconfig eth0 up"
+    },
+    {
+      "ts": 1772760567161791000,
+      "label": "+ ifconfig eth0 10.0.2.15 netmask 255.255.255.0 broadcast 10.0.2.255"
+    },
+    {
+      "ts": 1772760567232662000,
+      "label": "+ route add default gw 10.0.2.2"
+    },
+    {
+      "ts": 1772760567286334000,
+      "label": "+ '[' 1 -ge 1 ']'"
+    },
+    {
+      "ts": 1772760567289091000,
+      "label": "+ true"
+    },
+    {
+      "ts": 1772760567289959000,
+      "label": "+ sync"
+    },
+    {
+      "ts": 1772760567372112000,
+      "label": "+ sleep 0.1"
+    },
+    {
+      "ts": 1772760567515524000,
+      "label": "+ echo o"
+    },
+    {
+      "ts": 1772760567520457000,
+      "label": "[   16.284374] sysrq: Power Off"
+    },
+    {
+      "ts": 1772760567526977000,
+      "label": "[   16.290909] ACPI: PM: Preparing to enter system sleep state S5"
+    },
+    {
+      "ts": 1772760567528614000,
+      "label": "[   16.292597] reboot: Power down"
+    }
+  ],
+  "traces": [
+    {
+      "start": 1772760529712852000,
+      "end": 1772760530712852000
+    },
+    {
+      "start": 1772760554212852000,
+      "end": 1772760555212852000
+    },
+    {
+      "start": 1772760554712852000,
+      "end": 1772760555712852000
+    },
+    {
+      "start": 1772760555212852000,
+      "end": 1772760556212852000
+    },
+    {
+      "start": 1772760556712852000,
+      "end": 1772760557712852000
+    },
+    {
+      "start": 1772760557212852000,
+      "end": 1772760558212852000
+    },
+    {
+      "start": 1772760557712852000,
+      "end": 1772760558712852000
+    },
+    {
+      "start": 1772760558212852000,
+      "end": 1772760559212852000
+    },
+    {
+      "start": 1772760558712852000,
+      "end": 1772760559712852000
+    },
+    {
+      "start": 1772760559212852000,
+      "end": 1772760560212852000
+    },
+    {
+      "start": 1772760559712852000,
+      "end": 1772760560712852000
+    },
+    {
+      "start": 1772760560212852000,
+      "end": 1772760561212852000
+    },
+    {
+      "start": 1772760560712852000,
+      "end": 1772760561712852000
+    },
+    {
+      "start": 1772760561212852000,
+      "end": 1772760562212852000
+    },
+    {
+      "start": 1772760561712852000,
+      "end": 1772760562712852000
+    },
+    {
+      "start": 1772760562212852000,
+      "end": 1772760563212852000
+    },
+    {
+      "start": 1772760564712852000,
+      "end": 1772760565712852000
+    },
+    {
+      "start": 1772760565212852000,
+      "end": 1772760566212852000
+    },
+    {
+      "start": 1772760565712852000,
+      "end": 1772760566712852000
+    },
+    {
+      "start": 1772760566212852000,
+      "end": 1772760567212852000
+    },
+    {
+      "start": 1772760566712852000,
+      "end": 1772760567712852000
+    },
+    {
+      "start": 1772760567212852000,
+      "end": 1772760568212852000
+    }
+  ],
+  "trace_url": "traces",
+  "src_url": "sources"
+}
